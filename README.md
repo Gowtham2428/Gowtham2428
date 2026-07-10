@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi 👋 I'm Gowtham
 
-<!--
-**Gowtham2428/Gowtham2428** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Python Developer | Power BI Enthusiast
 
-Here are some ideas to get you started:
+Final-year Computer Science Engineering student passionate about Data Analytics, Python, SQL, Power BI, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently looking for Data Analyst opportunities.
+
+## 🚀 About Me
+
+- 🎓 Final Year BE CSE Student
+- 📊 Data Analytics Enthusiast
+- 🐍 Python Developer
+- 📈 Power BI Dashboard Creator
+- 💾 SQL & Excel
+- 🤖 Machine Learning
+- 🌱 Currently learning Django & Data Engineering
